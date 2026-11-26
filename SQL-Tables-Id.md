@@ -1,4 +1,4 @@
-Vi bruger et ID af datatypen INT som [PRIMARYKEY/PK](url) til at give hver række i en tabel en unik identifikation. Dette gør det nemmere at finde, opdatere og slette specifikke rækker samt at skabe relationer mellem forskellige tabeller ved hjælp af [FOREIGNKEYS/FK](url)
+Vi bruger et ID af datatypen INT som [PRIMARYKEY/PK](https://github.com/DanielTed23/DanielTed23/wiki/PRIMARYKEY-PK) til at give hver række i en tabel en unik identifikation. Dette gør det nemmere at finde, opdatere og slette specifikke rækker samt at skabe relationer mellem forskellige tabeller ved hjælp af [FOREIGNKEYS/FK](url)
 
 
 ***
