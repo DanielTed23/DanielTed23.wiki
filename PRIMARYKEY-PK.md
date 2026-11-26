@@ -1,0 +1,1 @@
+Vi bruger en Primary Key til at give hver række i vores tabeller en unik identifikation. I vores fx UserProfile-tabel bruger vi et GUID som ID, mens vi i vores øvrige tabeller bruger INT som ID. Begge fungerer som Primary Keys og kan bruges til at skabe relationer mellem tabellerne.
