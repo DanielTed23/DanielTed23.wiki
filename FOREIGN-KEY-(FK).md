@@ -1,4 +1,4 @@
-# Foreign Key (FK)
+ Foreign Key (FK)
 
 Vi bruger en Foreign Key til at skabe relationer mellem vores tabeller.
 
@@ -6,7 +6,7 @@ En Foreign Key refererer til en Primary Key i en anden tabel, så vi kan forbind
 
 ---
 
-## Eksempel på en Foreign Key
+ Eksempel på en Foreign Key
 
 <img width="800" alt="Foreign Key diagram" src="https://github.com/user-attachments/assets/d7aa3ea4-a89e-4bc7-afcc-756628c2de45" />
 
