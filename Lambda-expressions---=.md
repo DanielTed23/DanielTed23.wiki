@@ -10,4 +10,7 @@ int Double(int x)
 ***
 
 
+``` C#
 x => x * 2
+
+```
