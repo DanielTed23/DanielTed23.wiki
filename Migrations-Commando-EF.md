@@ -11,3 +11,15 @@ Dette opretter en Migrations-mappe med den kode, der beskriver din databases str
 
 
 "Update-Database"
+
+
+***
+
+
+### Fjerner migration
+
+
+"Remove-Migration"
+
+
+Fjerner seneste migration, hvis den ikke er anvendt
