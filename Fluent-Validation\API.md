@@ -25,3 +25,16 @@ RuleFor(x => x.Name)
     .NotEmpty()
     .MaximumLength(100);
 ```
+
+
+
+
+FluentValidation – Validering af brugerens input - vis fx vores API ligger åbent så man ikke bare kan smide alt muligt ind 
+
+
+
+Fluent API – Konfiguration af databasen - sørge for det der kommer ind i databasen  
+
+
+
+ 
