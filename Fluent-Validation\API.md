@@ -31,11 +31,13 @@ RuleFor(x => x.Name)
 
 
 
-# FluentValidation – Validering af brugerens input - vis fx vores API ligger åbent så man ikke bare kan smide alt muligt ind 
+# FluentValidation 
+– Validering af brugerens input - vis fx vores API ligger åbent så man ikke bare kan smide alt muligt ind 
 
 
 
-# Fluent API – Konfiguration af databasen - sørge for det der kommer ind i databasen  
+# Fluent API
+ – Konfiguration af databasen - sørge for det der kommer ind i databasen  
 
 
 
