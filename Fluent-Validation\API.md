@@ -28,11 +28,15 @@ RuleFor(x => x.Name)
 
 
 ***
+# FluentValidation
 
+Vi bruger FluentValidation til at sikre, at vores API kun accepterer gyldige data.
 
+Hvis vores API ligger på nettet, kan en bruger sende requests direkte til vores API uden at bruge vores hjemmeside eller app.
 
-# FluentValidation 
-– Validering af brugerens input - vis fx vores API ligger åbent så man ikke bare kan smide alt muligt ind 
+For at brugeren ikke bare kan sende hvad som helst ind, har vi opsat valideringsregler i vores backend, som kontrollerer de data, brugeren sender.
+
+På den måde undgår vi at gemme ugyldige data i vores database.
 
 
 
