@@ -1,0 +1,3 @@
+En const er et navn for en værdi, der ligger fast. Hvis du skriver const int MinutterPrTime = 60;, kan du bruge navnet MinutterPrTime overalt, hvor du har brug for tallet 60 i den betydning.
+
+En almindelig variabel kan få en ny værdi undervejs. Med const sikrer C#, at værdien er kendt, allerede når koden kompileres, og at du aldrig kan tildele den en ny værdi. Så hvis du senere skriver MinutterPrTime = 90;, får du en kompileringsfejl.
